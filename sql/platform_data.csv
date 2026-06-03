@@ -1,0 +1,161 @@
+User_ID,Timestamp,Platform,Rating,Satisfaction,NPS,NPS_Type
+1,2026-03-31 00:12:29,Netflix,4,3.17,7,Passive
+1,2026-03-31 00:12:29,Amazon Prime Video,4,3.17,7,Passive
+2,2026-03-31 00:26:48,Netflix,4,4.33,10,Promoter
+2,2026-03-31 00:26:48,Amazon Prime Video,4,4.33,10,Promoter
+2,2026-03-31 00:26:48,Jio Hotstar,4,4.33,10,Promoter
+2,2026-03-31 00:26:48,Crunchyroll,4,4.33,10,Promoter
+3,2026-03-31 00:28:24,Netflix,5,3.17,10,Promoter
+3,2026-03-31 00:28:24,Amazon Prime Video,5,3.17,10,Promoter
+3,2026-03-31 00:28:24,Jio Hotstar,5,3.17,10,Promoter
+4,2026-03-31 00:32:05,Netflix,4,3.67,8,Passive
+4,2026-03-31 00:32:05,Amazon Prime Video,4,3.67,8,Passive
+4,2026-03-31 00:32:05,Jio Hotstar,4,3.67,8,Passive
+4,2026-03-31 00:32:05,Zee5,4,3.67,8,Passive
+5,2026-03-31 00:38:56,Netflix,4,2.92,6,Detractor
+5,2026-03-31 00:38:56,Crunchyroll,4,2.92,6,Detractor
+6,2026-03-31 00:39:30,Netflix,5,3.17,2,Detractor
+6,2026-03-31 00:39:30,Amazon Prime Video,5,3.17,2,Detractor
+6,2026-03-31 00:39:30,Jio Hotstar,5,3.17,2,Detractor
+7,2026-03-31 00:41:00,Netflix,3,2.92,7,Passive
+7,2026-03-31 00:41:00,Amazon Prime Video,3,2.92,7,Passive
+7,2026-03-31 00:41:00,Jio Hotstar,3,2.92,7,Passive
+8,2026-03-31 00:43:25,Netflix,5,2.75,1,Detractor
+9,2026-03-31 01:01:57,Netflix,5,5.0,10,Promoter
+9,2026-03-31 01:01:57,Amazon Prime Video,5,5.0,10,Promoter
+9,2026-03-31 01:01:57,Jio Hotstar,5,5.0,10,Promoter
+9,2026-03-31 01:01:57,Zee5,5,5.0,10,Promoter
+10,2026-03-31 01:03:33,Netflix,5,2.42,5,Detractor
+11,2026-03-31 01:31:01,Netflix,5,4.67,9,Promoter
+11,2026-03-31 01:31:01,Amazon Prime Video,5,4.67,9,Promoter
+11,2026-03-31 01:31:01,Jio Hotstar,5,4.67,9,Promoter
+11,2026-03-31 01:31:01,Zee5,5,4.67,9,Promoter
+12,2026-03-31 04:18:22,Netflix,4,3.67,8,Passive
+12,2026-03-31 04:18:22,Amazon Prime Video,4,3.67,8,Passive
+12,2026-03-31 04:18:22,Jio Hotstar,4,3.67,8,Passive
+12,2026-03-31 04:18:22,Zee5,4,3.67,8,Passive
+13,2026-03-31 05:50:29,Netflix,4,3.32,10,Promoter
+13,2026-03-31 05:50:29,Amazon Prime Video,4,3.32,10,Promoter
+14,2026-03-31 06:07:12,Netflix,4,2.75,6,Detractor
+14,2026-03-31 06:07:12,Amazon Prime Video,4,2.75,6,Detractor
+15,2026-03-31 06:27:55,Jio Hotstar,3,2.42,2,Detractor
+16,2026-03-31 07:15:31,Amazon Prime Video,4,3.25,2,Detractor
+16,2026-03-31 07:15:31,Jio Hotstar,4,3.25,2,Detractor
+17,2026-03-31 07:24:13,Netflix,4,3.67,6,Detractor
+17,2026-03-31 07:24:13,Amazon Prime Video,4,3.67,6,Detractor
+17,2026-03-31 07:24:13,Jio Hotstar,4,3.67,6,Detractor
+18,2026-03-31 07:48:26,Netflix,5,3.58,3,Detractor
+18,2026-03-31 07:48:26,Amazon Prime Video,5,3.58,3,Detractor
+18,2026-03-31 07:48:26,Jio Hotstar,5,3.58,3,Detractor
+19,2026-03-31 07:49:20,Netflix,5,2.75,5,Detractor
+19,2026-03-31 07:49:20,Amazon Prime Video,5,2.75,5,Detractor
+19,2026-03-31 07:49:20,Jio Hotstar,5,2.75,5,Detractor
+20,2026-03-31 08:07:43,Netflix,3,2.92,5,Detractor
+20,2026-03-31 08:07:43,Amazon Prime Video,3,2.92,5,Detractor
+21,2026-03-31 08:10:54,Jio Hotstar,5,2.75,1,Detractor
+22,2026-03-31 08:16:06,Netflix,4,3.67,6,Detractor
+22,2026-03-31 08:16:06,Amazon Prime Video,4,3.67,6,Detractor
+22,2026-03-31 08:16:06,Jio Hotstar,4,3.67,6,Detractor
+23,2026-03-31 08:35:23,Netflix,4,3.67,8,Passive
+24,2026-03-31 08:36:35,Amazon Prime Video,3,2.17,1,Detractor
+24,2026-03-31 08:36:35,Jio Hotstar,3,2.17,1,Detractor
+25,2026-03-31 08:45:20,Netflix,4,3.67,5,Detractor
+25,2026-03-31 08:45:20,Amazon Prime Video,4,3.67,5,Detractor
+25,2026-03-31 08:45:20,Jio Hotstar,4,3.67,5,Detractor
+26,2026-03-31 08:47:39,Netflix,4,4.33,7,Passive
+27,2026-03-31 08:52:26,Netflix,4,4.33,5,Detractor
+27,2026-03-31 08:52:26,Amazon Prime Video,4,4.33,5,Detractor
+27,2026-03-31 08:52:26,Jio Hotstar,4,4.33,5,Detractor
+28,2026-03-31 09:04:47,Netflix,4,4.33,9,Promoter
+28,2026-03-31 09:04:47,Amazon Prime Video,4,4.33,9,Promoter
+28,2026-03-31 09:04:47,Jio Hotstar,4,4.33,9,Promoter
+29,2026-03-31 09:13:56,Netflix,3,2.92,7,Passive
+29,2026-03-31 09:13:56,Amazon Prime Video,3,2.92,7,Passive
+29,2026-03-31 09:13:56,Jio Hotstar,3,2.92,7,Passive
+30,2026-03-31 09:15:01,Crunchyroll,4,2.75,5,Detractor
+31,2026-03-31 09:27:52,Netflix,4,3.92,10,Promoter
+31,2026-03-31 09:27:52,Jio Hotstar,4,3.92,10,Promoter
+32,2026-03-31 09:36:24,Jio Hotstar,4,2.42,8,Passive
+33,2026-03-31 09:37:21,Netflix,4,3.08,6,Detractor
+33,2026-03-31 09:37:21,Amazon Prime Video,4,3.08,6,Detractor
+33,2026-03-31 09:37:21,Jio Hotstar,4,3.08,6,Detractor
+34,2026-03-31 09:37:52,Castle,4,4.33,6,Detractor
+35,2026-03-31 10:07:18,Netflix,4,3.25,2,Detractor
+36,2026-03-31 10:09:13,Jio Hotstar,3,2.92,7,Passive
+37,2026-03-31 10:11:05,Jio Hotstar,4,2.42,7,Passive
+38,2026-03-31 10:13:31,Netflix,4,2.42,9,Promoter
+38,2026-03-31 10:13:31,Jio Hotstar,4,2.42,9,Promoter
+39,2026-03-31 10:16:37,Jio Hotstar,5,4.58,10,Promoter
+40,2026-03-31 10:25:00,Netflix,4,2.83,5,Detractor
+41,2026-03-31 10:31:24,Netflix,5,4.25,9,Promoter
+42,2026-03-31 10:39:21,Netflix,4,2.83,8,Passive
+42,2026-03-31 10:39:21,Amazon Prime Video,4,2.83,8,Passive
+42,2026-03-31 10:39:21,Jio Hotstar,4,2.83,8,Passive
+43,2026-03-31 10:39:50,Jio Hotstar,3,3.0,3,Detractor
+43,2026-03-31 10:39:50,Pirated Content,3,3.0,3,Detractor
+44,2026-03-31 10:52:42,Netflix,4,3.67,7,Passive
+44,2026-03-31 10:52:42,Amazon Prime Video,4,3.67,7,Passive
+44,2026-03-31 10:52:42,Jio Hotstar,4,3.67,7,Passive
+45,2026-03-31 10:53:47,Netflix,5,4.67,1,Detractor
+46,2026-03-31 11:07:40,Jio Hotstar,5,3.67,1,Detractor
+47,2026-03-31 11:25:10,Netflix,3,2.58,1,Detractor
+48,2026-03-31 11:33:30,Netflix,4,2.83,7,Passive
+48,2026-03-31 11:33:30,Amazon Prime Video,4,2.83,7,Passive
+49,2026-03-31 11:37:16,Netflix,3,2.08,8,Passive
+49,2026-03-31 11:37:16,Amazon Prime Video,3,2.08,8,Passive
+49,2026-03-31 11:37:16,Jio Hotstar,3,2.08,8,Passive
+50,2026-03-31 11:53:53,Netflix,4,2.83,4,Detractor
+50,2026-03-31 11:53:53,Zee5,4,2.83,4,Detractor
+50,2026-03-31 11:53:53,Crunchyroll,4,2.83,4,Detractor
+51,2026-03-31 11:54:33,Netflix,3,3.33,4,Detractor
+51,2026-03-31 11:54:33,Amazon Prime Video,3,3.33,4,Detractor
+52,2026-03-31 12:08:53,Netflix,3,2.08,4,Detractor
+52,2026-03-31 12:08:53,Amazon Prime Video,3,2.08,4,Detractor
+52,2026-03-31 12:08:53,Jio Hotstar,3,2.08,4,Detractor
+53,2026-03-31 12:12:52,Jio Hotstar,4,3.5,8,Passive
+54,2026-03-31 12:59:28,Netflix,3,2.5,5,Detractor
+54,2026-03-31 12:59:28,Amazon Prime Video,3,2.5,5,Detractor
+54,2026-03-31 12:59:28,Jio Hotstar,3,2.5,5,Detractor
+55,2026-03-31 13:03:53,Netflix,3,2.5,5,Detractor
+55,2026-03-31 13:03:53,Amazon Prime Video,3,2.5,5,Detractor
+55,2026-03-31 13:03:53,Jio Hotstar,3,2.5,5,Detractor
+56,2026-03-31 13:07:45,Netflix,5,5.0,10,Promoter
+57,2026-03-31 15:52:08,Amazon Prime Video,4,3.67,5,Detractor
+57,2026-03-31 15:52:08,Jio Hotstar,4,3.67,5,Detractor
+58,2026-03-31 16:42:48,Netflix,3,3.33,3,Detractor
+58,2026-03-31 16:42:48,Amazon Prime Video,3,3.33,3,Detractor
+58,2026-03-31 16:42:48,Jio Hotstar,3,3.33,3,Detractor
+58,2026-03-31 16:42:48,Zee5,3,3.33,3,Detractor
+59,2026-03-31 18:19:05,Jio Hotstar,3,2.58,6,Detractor
+60,2026-03-31 18:50:06,Netflix,4,3.67,7,Passive
+60,2026-03-31 18:50:06,Jio Hotstar,4,3.67,7,Passive
+60,2026-03-31 18:50:06,FanCode,4,3.67,7,Passive
+61,2026-03-31 18:50:46,Netflix,5,2.83,3,Detractor
+61,2026-03-31 18:50:46,Amazon Prime Video,5,2.83,3,Detractor
+61,2026-03-31 18:50:46,Jio Hotstar,5,2.83,3,Detractor
+61,2026-03-31 18:50:46,Zee5,5,2.83,3,Detractor
+62,2026-03-31 20:59:57,Netflix,4,3.92,9,Promoter
+63,2026-03-31 21:00:47,Netflix,4,2.83,7,Passive
+63,2026-03-31 21:00:47,Amazon Prime Video,4,2.83,7,Passive
+63,2026-03-31 21:00:47,Jio Hotstar,4,2.83,7,Passive
+64,2026-03-31 21:14:57,Jio Hotstar,3,3.33,5,Detractor
+65,2026-03-31 22:05:29,Netflix,4,3.67,5,Detractor
+65,2026-03-31 22:05:29,Amazon Prime Video,4,3.67,5,Detractor
+66,2026-03-31 22:28:30,Netflix,5,5.0,7,Passive
+66,2026-03-31 22:28:30,Amazon Prime Video,5,5.0,7,Passive
+66,2026-03-31 22:28:30,Jio Hotstar,5,5.0,7,Passive
+66,2026-03-31 22:28:30,Zee5,5,5.0,7,Passive
+67,2026-04-01 07:15:20,Netflix,4,3.67,6,Detractor
+67,2026-04-01 07:15:20,Jio Hotstar,4,3.67,6,Detractor
+68,2026-04-01 07:25:11,Netflix,5,4.67,5,Detractor
+68,2026-04-01 07:25:11,Amazon Prime Video,5,4.67,5,Detractor
+69,2026-04-01 08:25:15,Netflix,4,4.67,8,Passive
+69,2026-04-01 08:25:15,Amazon Prime Video,4,4.67,8,Passive
+69,2026-04-01 08:25:15,Jio Hotstar,4,4.67,8,Passive
+70,2026-04-01 08:50:30,Netflix,4,4.33,7,Passive
+71,2026-04-01 21:18:10,Netflix,3,2.58,7,Passive
+72,2026-04-01 22:02:03,Jio Hotstar,2,1.75,9,Promoter
+73,2026-04-01 22:04:47,Jio Hotstar,2,1.75,9,Promoter
+74,2026-04-02 19:39:24,Jio Hotstar,2,2.58,4,Detractor
+75,2026-04-02 20:59:03,Netflix,1,2.67,2,Detractor
+75,2026-04-02 20:59:03,Zee5,1,2.67,2,Detractor

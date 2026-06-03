@@ -1,0 +1,10 @@
+Metric,Value
+Raw rows,76
+Removed rows,1
+Final cleaned rows,75
+User table rows,75
+Platform table rows,160
+Raw columns,17
+Cleaned columns,22
+User table columns,19
+Platform table columns,7
